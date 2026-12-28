@@ -1,5 +1,5 @@
 # Changelog
-
+owner Giorgi Meskhidze 
 !!! warning "Material for MkDocs reaches end of life on May 5, 2027"
 
     Material for MkDocs is in maintenance mode and no longer receives new features.
